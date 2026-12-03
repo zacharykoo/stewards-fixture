@@ -1,0 +1,19 @@
+README.md
+  s_32e89152f72316::t_8a22e3221f96ec 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.9",
+  "base_commit_sha": "14e7cd0457caf5e4b642640415de762c17ec2d63",
+  "prompts": {},
+  "sessions": {
+    "s_32e89152f72316": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23de3-b2dd-7882-b49f-16637120e06f",
+        "model": "unknown"
+      },
+      "human_author": "Zachary Koo <zmhkooseng@gmail.com>"
+    }
+  }
+}

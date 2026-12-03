@@ -1,0 +1,13 @@
+services:
+  stewards:
+    name: Stewards
+    description: Open http://localhost:48986 in the Ona Browser.
+    readinessTimeout: 15m
+    triggeredBy:
+      - manual
+      - postEnvironmentStart
+    commands:
+      start: bash .ona/start-stewards.sh
+      ready: |
+        test -f "${XDG_STATE_HOME:-$HOME/.local/state}/stewards-fixture/ona-ready" &&
+          curl --silent --fail --output /dev/null http://127.0.0.1:48986/

@@ -13,5 +13,6 @@ as a test fixture.
 From the repository root, run:
 
 ```sh
+go vet ./...
 go test ./...
 ```

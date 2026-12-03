@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "linear": {
+    "teams": []
+  },
+  "label": "stewards-fixture-managed",
+  "nightly": {
+    "at": "01:00",
+    "timezone": "UTC",
+    "until": "02:45",
+    "max": 100
+  },
+  "projectSteward": {
+    "model": "codex/gpt-6.2-sol/medium"
+  },
+  "bigDecisions": [
+    {
+      "text": "Changes to the public fixture README require Zach's review and merge",
+      "decide": "user",
+      "paths": [
+        "README.md"
+      ]
+    },
+    {
+      "text": "Changes to the fixture's Stewards guidance or CI rules",
+      "decide": "user",
+      "paths": [
+        ".bb/**",
+        ".github/workflows/**"
+      ]
+    }
+  ],
+  "deps": {
+    "autoAdopt": []
+  },
+  "playbooks": {
+    "ticket": "local-tickets"
+  }
+}
